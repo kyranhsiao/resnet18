@@ -51,14 +51,29 @@ tensorboard --logdir logs
 <table>
   <tr>
     <td align="center">
-      <img src="assets/log_loss.png" width="100%">
+      <img src="assets/1_resnet_loss_train_val.png" width="100%">
       <br>
-      <b>Logs for loss</b>
+      <b>ResNet18 Training & Validation Loss</b>
     </td>
     <td align="center">
-      <img src="assets/log_acc.png" width="100%">
+      <img src="assets/2_resnet_acc_train_val.png" width="100%">
       <br>
-      <b>Logs for accuracy</b>
+      <b>ResNet18 Training & Validation Accuracy</b>
+    </td>
+  </tr>
+</table>
+
+<table>
+  <tr>
+    <td align="center">
+      <img src="assets/3_plain_loss_train_val.png" width="100%">
+      <br>
+      <b>Plain Network Training & Validation Loss</b>
+    </td>
+    <td align="center">
+      <img src="assets/4_plain_acc_train_val.png" width="100%">
+      <br>
+      <b>Plain Network Training & Validation Accuracy</b>
     </td>
   </tr>
 </table>
