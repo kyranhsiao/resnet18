@@ -86,7 +86,7 @@ def test(
     correct = 0
     total = 0
     with torch.no_grad():
-        pbar = tqdm(dataloader, desc=f"Epoch {epoch + 1} [Val]")
+        pbar = tqdm(dataloader, desc=f"Epoch {epoch + 1} [Test]")
         for images, labels in pbar:
             images, labels = images.to(device), labels.to(device)
             
@@ -106,8 +106,8 @@ def test(
     epoch_loss = running_loss / total
     epoch_acc = 100.0 * correct / total
     
-    writer.add_scalar('Loss/val', epoch_loss, epoch)
-    writer.add_scalar('Accuracy/val', epoch_acc, epoch)
+    writer.add_scalar('Loss/Test', epoch_loss, epoch)
+    writer.add_scalar('Accuracy/Test', epoch_acc, epoch)
     
     return epoch_loss, epoch_acc
 

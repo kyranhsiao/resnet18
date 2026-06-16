@@ -120,9 +120,17 @@ if __name__ == '__main__':
     batch_size = 64
     resnet18 = ResNet18(num_classes=num_classes, use_residual=use_residual)
     dummpy_input = torch.randn(batch_size, 3, 32, 32) # CIFAR-10 输入尺寸
+    print('🚀 打印网络架构:')
+    print(resnet18)
+    print('=' * 50)
+
     print(f'{"Input shape":<15}: {dummpy_input.shape}')
     print('=' * 50)
     print('🚀 Testing ResNet18 with residual connections:')
+    with torch.no_grad():
+        x = resnet18.conv1(dummpy_input)
+        print(f'{"After conv1":<15}: {x.shape}')
+        x = resnet18.layer1(x)
     with torch.no_grad():
         x = resnet18.conv1(dummpy_input)
         print(f'{"After conv1":<15}: {x.shape}')
